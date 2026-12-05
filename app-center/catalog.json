@@ -3,7 +3,7 @@
   "generated_at": "2026-11-13",
   "public_snapshot_at": "2026-11-04T19:00:52.040Z",
   "public_snapshot_complete": true,
-  "notice": "Catalog entries have distinct readiness: native Trellis fixtures, external package-manager preflight candidates, and unassessed public GitHub repositories. This page never installs or authorizes anything.",
+  "notice": "Catalog entries have distinct readiness: native Trellis fixtures, external package-manager preflight candidates, and unassessed public GitHub repositories. This page never installs or authorizes anything. The historical public snapshot is supplemented by current public Convergence selections; the supplement is not a fresh complete account snapshot.",
   "apps": [
     {
       "id": "trellis:overstrings-cli",
@@ -496,7 +496,7 @@
       "id": "phi:Agentora",
       "name": "Agentora",
       "description": "Local-first multi-agent orchestration studio for Ollama. Turn your private AI models into collaborative teams that think, debate, create, and execute—beautifully, offline, and under your full control.",
-      "category": "Φ Infrastructure",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -526,7 +526,7 @@
       "id": "phi:Altermath",
       "name": "Altermath",
       "description": "Where bounded systems meet, relationships become computation.  A reference framework for nested-bubble geometry, dynamic relational junctions, state transformation, and computational coupling.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 06 Research Laboratories",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -730,7 +730,7 @@
       "id": "phi:Blackout",
       "name": "Blackout",
       "description": "A retro-first, VR-bound 1947 Chicago noir mystery starring private investigator Vincent Morrow.",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 07 Game Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -761,7 +761,7 @@
       "id": "phi:BounceDeck",
       "name": "BounceDeck",
       "description": "Public source repository; no install capability established.",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -777,7 +777,7 @@
       "id": "phi:BrainC",
       "name": "BrainC",
       "description": "A full local AI ecosystem that runs on Ollama with a Python/FastAPI chat interface.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -808,7 +808,7 @@
       "id": "phi:Browsallax",
       "name": "Browsallax",
       "description": "A free browser for humans, machines, and everything in between.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 09 Everyday Computing",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -1186,7 +1186,7 @@
       "id": "phi:Domistika",
       "name": "Domistika",
       "description": "Domistika is an independent browser art application created for artists who want a focused sketching space without subscriptions, locked tools, or device-specific installs.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 09 Everyday Computing",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -1249,7 +1249,7 @@
       "id": "phi:ElsewhereEngine",
       "name": "ElsewhereEngine",
       "description": "An original interconnected science-fantasy multiverse where stories become physics, magic crosses boundaries, and a forgotten cosmic bureaucracy tries to maintain reality.",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 07 Game Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -1345,7 +1345,7 @@
       "id": "phi:FieldAtlas",
       "name": "FieldAtlas",
       "description": "A cozy, interactive library of live GitHub Pages projects by MichaelWave369.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 05 Network Operations",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -1455,7 +1455,7 @@
       "id": "phi:FieldShield",
       "name": "FieldShield",
       "description": "FieldShield is an experimental, independently reusable trust-and-safety layer. Its first milestone is a standard-library-only, offline static scanner. It helps identify risky installer hooks, suspicious command patterns, and potential prompt-injection instructions before you inst",
-      "category": "Φ Infrastructure",
+      "category": "Φ Convergence · 05 Network Operations",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -1518,7 +1518,7 @@
       "id": "phi:FramefieldStudio",
       "name": "FramefieldStudio",
       "description": "An original, MIT-licensed React/Vite browser 3D keyframe animation editor. Working title. This is an independent project inspired by familiar animation-editor workflows, not a fork of Blender and not affiliated with it.",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -1630,7 +1630,7 @@
       "id": "phi:GitPorch",
       "name": "GitPorch",
       "description": "Your code. Your porch. Your rules.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 03 Developer",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2074,7 +2074,7 @@
       "id": "phi:Memoria",
       "name": "Memoria",
       "description": "Central local memory bank that all your Triad apps (Agentora, Growora, Mindora, Reconnect, etc.) can read/write to. Long-term vector + structured memory with privacy controls and search.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 08 System and Security",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2166,7 +2166,7 @@
       "id": "phi:MoreBounceLabs",
       "name": "MoreBounceLabs",
       "description": "A local-first music house for Mikey More Bounce / MicTek, with an album vault, listening lounge, visual lab, radio stations, two DJ decks, browser-local favorites and playlists, and a persistent player.",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2262,7 +2262,7 @@
       "id": "phi:NestedBubbleGear",
       "name": "NestedBubbleGear",
       "description": "Nested Bubble/Gear (NBG): reproducible experiments in hidden causal residue, interface transport, ordered composition, holonomy, local-to-global structure, and Altermath.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 06 Research Laboratories",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2433,7 +2433,7 @@
       "id": "phi:ParaCalc369",
       "name": "ParaCalc369",
       "description": "A free, MIT-licensed scientific calculator built with React + Vite and designed for GitHub Pages.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 09 Everyday Computing",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2449,7 +2449,7 @@
       "id": "phi:paracut",
       "name": "paracut",
       "description": "ParaCut is a video editor where every cut, trim, caption, effect, AI suggestion, and export becomes a reversible receipt.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2513,7 +2513,7 @@
       "id": "phi:parallax-pixelforge",
       "name": "parallax-pixelforge",
       "description": " a local-first retro Creator OS for building, playtesting, packaging, and evolving small game worlds.",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2529,7 +2529,7 @@
       "id": "phi:parallax-watchtower",
       "name": "parallax-watchtower",
       "description": "Real-time signal atlas and OSINT field ledger for earthquakes, news, maps, markets, watch zones, and receipt-based situational awareness.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 05 Network Operations",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2673,7 +2673,7 @@
       "id": "phi:PHIAudio",
       "name": "PHIAudio",
       "description": "Public source repository; no install capability established.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2704,7 +2704,7 @@
       "id": "phi:phibot",
       "name": "phibot",
       "description": "PhiBot is a governed micro-agent runtime inspired by the Vessie / PhiVessel architecture.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2720,7 +2720,7 @@
       "id": "phi:PhiBox",
       "name": "PhiBox",
       "description": "The Infinite Groove Machine.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2752,7 +2752,7 @@
       "id": "phi:PhiCade",
       "name": "PhiCade",
       "description": "PhiCade is an open-source retro game runtime and emulator front end built around one core idea: every player enters through the same governed runtime seam.",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 07 Game Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2784,7 +2784,7 @@
       "id": "phi:PhiCompile",
       "name": "PhiCompile",
       "description": "ΦCompile is an original, local-first prototype for evidence-governed knowledge compilation.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 03 Developer",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2864,7 +2864,7 @@
       "id": "phi:PhiGrooveDrive",
       "name": "PhiGrooveDrive",
       "description": "Liquid Interface Lab The space between motion.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2895,7 +2895,7 @@
       "id": "phi:PhiKeyhole369",
       "name": "PhiKeyhole369",
       "description": "Public source repository; no install capability established.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 08 System and Security",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2910,7 +2910,7 @@
       "id": "phi:PhiLearn",
       "name": "PhiLearn",
       "description": "Adaptive Agent Learning & Evaluation Lab",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 09 Everyday Computing",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2926,7 +2926,7 @@
       "id": "phi:PhiMadaPrime",
       "name": "PhiMadaPrime",
       "description": "An armada of Φ software. One living virtual office.",
-      "category": "Φ Infrastructure",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2942,7 +2942,7 @@
       "id": "phi:PhiMapper369",
       "name": "PhiMapper369",
       "description": "PhiMapper369 is an MIT-licensed, browser-based projection mapping studio. ",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 05 Network Operations",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -2990,7 +2990,7 @@
       "id": "phi:phioffice369",
       "name": "phioffice369",
       "description": "A free, local-first, AI-assisted sovereign productivity suite.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 09 Everyday Computing",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3022,7 +3022,7 @@
       "id": "phi:PhiOS",
       "name": "PhiOS",
       "description": "PhiOS - Sovereign Computing Shell",
-      "category": "Φ Infrastructure",
+      "category": "Φ Convergence · 01 Foundation",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3102,7 +3102,7 @@
       "id": "phi:PhiPress",
       "name": "PhiPress",
       "description": "A research platform for garment renewal using nested fluid-flow cells, localized cleaning, contaminant extraction, controlled drying, and shape-aware finishing.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 09 Everyday Computing",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3148,7 +3148,7 @@
       "id": "phi:PhiSafe",
       "name": "PhiSafe",
       "description": "PhiSafe is a privacy-first, offline-capable household preparedness planner. It is designed to help a household manage an evacuation checklist, people/animal counts, safe transport capacity, supplies, and print-ready documents. It does not predict war, monitor hazards, or send eme",
-      "category": "Φ Infrastructure",
+      "category": "Φ Convergence · 08 System and Security",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3164,7 +3164,7 @@
       "id": "phi:PhiScribe",
       "name": "PhiScribe",
       "description": "Voice → text → PDF. A free, original, dependency-free, local-first transcript and document editor, suitable for GitHub Pages.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 09 Everyday Computing",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3180,7 +3180,7 @@
       "id": "phi:PhiServe",
       "name": "PhiServe",
       "description": "Public source repository; no install capability established.",
-      "category": "Φ Infrastructure",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3196,7 +3196,7 @@
       "id": "phi:PhiSkrit",
       "name": "PhiSkrit",
       "description": "Three runnable educational experiments inspired by classical Indian intellectual traditions.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 03 Developer",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3228,7 +3228,7 @@
       "id": "phi:Phithon",
       "name": "Phithon",
       "description": "The Language of the Field. An original, MIT-licensed, Python-inspired programming language with an in-browser playground and Node.js command-line runner.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 03 Developer",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3244,7 +3244,7 @@
       "id": "phi:PHIVid",
       "name": "PHIVid",
       "description": "Public source repository; no install capability established.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3322,7 +3322,7 @@
       "id": "phi:PocketBrain",
       "name": "PocketBrain",
       "description": "PocketBrain is a private, phone-first AI brain that runs locally, remembers locally, and stays under your control.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3448,7 +3448,7 @@
       "id": "phi:RacetoOblivion",
       "name": "RacetoOblivion",
       "description": "The end of everything is only the beginning.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 07 Game Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3621,7 +3621,7 @@
       "id": "phi:RetroVerse",
       "name": "RetroVerse",
       "description": "A real retro-computer time machine in your browser. ",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 07 Game Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3794,7 +3794,7 @@
       "id": "phi:SuperPhiVessel",
       "name": "SuperPhiVessel",
       "description": "Super Φ.Vessel (Vessie) is an experimental governed cognitive operating layer for AI systems.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3826,7 +3826,7 @@
       "id": "phi:think-tank",
       "name": "think-tank",
       "description": "A governed, event-sourced multi-mind control room. Cognitive roles are staffed by model/provider seats, coordinated through Commonline, routed by Crane Fly, evaluated through the Reality Gate, and kept under explicit human operator authority.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 02 Intelligence",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3857,7 +3857,7 @@
       "id": "phi:Trellis",
       "name": "Trellis",
       "description": "Trellis is a local-first package manager prototype designed for trustworthy, deterministic package workflows.",
-      "category": "Φ Infrastructure",
+      "category": "Φ Convergence · 01 Foundation",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3919,7 +3919,7 @@
       "id": "phi:Vibe",
       "name": "Vibe",
       "description": "Vibe is an intent-first programming language and compiler prototype. Its core principle is:  A program is valid only if the generated implementation preserves intent above the bridge threshold.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 03 Developer",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3935,7 +3935,7 @@
       "id": "phi:WastelandWorkshopStudio",
       "name": "WastelandWorkshopStudio",
       "description": "An original, unofficial mod-authoring studio for the Fallout series, from the classic isometric games toward later generations.",
-      "category": "Φ Repositories",
+      "category": "Φ Convergence · 07 Game Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -3951,7 +3951,7 @@
       "id": "phi:WaveForgeStudio",
       "name": "WaveForgeStudio",
       "description": "WaveForge: PHI369 Sovereign Media Engine",
-      "category": "Φ Creative & XR",
+      "category": "Φ Convergence · 04 Creative Studios",
       "kind": "phi_repo",
       "status": "review_required",
       "platforms": [
@@ -4024,6 +4024,529 @@
       "homepage": "https://michaelwave369.github.io/xi-vessel-bridge/",
       "language": "Python",
       "archived": false
+    },
+    {
+      "id": "phi:PhiGenesis",
+      "name": "PhiGenesis",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 02 Intelligence",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiGenesis",
+      "source": "https://github.com/MichaelWave369/PhiGenesis",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiPsyche",
+      "name": "PhiPsyche",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 02 Intelligence",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiPsyche",
+      "source": "https://github.com/MichaelWave369/PhiPsyche",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiTyper",
+      "name": "PhiTyper",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 03 Developer",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiTyper",
+      "source": "https://github.com/MichaelWave369/PhiTyper",
+      "archived": false
+    },
+    {
+      "id": "phi:CodeBound",
+      "name": "CodeBound",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 03 Developer",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/CodeBound",
+      "source": "https://github.com/MichaelWave369/CodeBound",
+      "archived": false
+    },
+    {
+      "id": "phi:GMED",
+      "name": "GMED",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 03 Developer",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/GMED",
+      "source": "https://github.com/MichaelWave369/GMED",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiRepoNerve",
+      "name": "PhiRepoNerve",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 03 Developer",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiRepoNerve",
+      "source": "https://github.com/MichaelWave369/PhiRepoNerve",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiProof",
+      "name": "PhiProof",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 03 Developer",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiProof",
+      "source": "https://github.com/MichaelWave369/PhiProof",
+      "archived": false
+    },
+    {
+      "id": "phi:PhianoSheets",
+      "name": "PhianoSheets",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 04 Creative Studios",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhianoSheets",
+      "source": "https://github.com/MichaelWave369/PhianoSheets",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiPull",
+      "name": "PhiPull",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 05 Network Operations",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiPull",
+      "source": "https://github.com/MichaelWave369/PhiPull",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiCircuitLab",
+      "name": "PhiCircuitLab",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 05 Network Operations",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiCircuitLab",
+      "source": "https://github.com/MichaelWave369/PhiCircuitLab",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiShieldNetwork",
+      "name": "PhiShieldNetwork",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 05 Network Operations",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiShieldNetwork",
+      "source": "https://github.com/MichaelWave369/PhiShieldNetwork",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiMatrix",
+      "name": "PhiMatrix",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiMatrix",
+      "source": "https://github.com/MichaelWave369/PhiMatrix",
+      "archived": false
+    },
+    {
+      "id": "phi:XiPhiOmega",
+      "name": "XiPhiOmega",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/XiPhiOmega",
+      "source": "https://github.com/MichaelWave369/XiPhiOmega",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiSpacetime",
+      "name": "PhiSpacetime",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiSpacetime",
+      "source": "https://github.com/MichaelWave369/PhiSpacetime",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiDiscovery",
+      "name": "PhiDiscovery",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiDiscovery",
+      "source": "https://github.com/MichaelWave369/PhiDiscovery",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiSemantics",
+      "name": "PhiSemantics",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiSemantics",
+      "source": "https://github.com/MichaelWave369/PhiSemantics",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiAtomic",
+      "name": "PhiAtomic",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiAtomic",
+      "source": "https://github.com/MichaelWave369/PhiAtomic",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiCortex",
+      "name": "PhiCortex",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiCortex",
+      "source": "https://github.com/MichaelWave369/PhiCortex",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiHuman369",
+      "name": "PhiHuman369",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 06 Research Laboratories",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiHuman369",
+      "source": "https://github.com/MichaelWave369/PhiHuman369",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiQuest",
+      "name": "PhiQuest",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 07 Game Studios",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiQuest",
+      "source": "https://github.com/MichaelWave369/PhiQuest",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiBall369",
+      "name": "PhiBall369",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 07 Game Studios",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiBall369",
+      "source": "https://github.com/MichaelWave369/PhiBall369",
+      "archived": false
+    },
+    {
+      "id": "phi:CIVILLAX",
+      "name": "CIVILLAX",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 07 Game Studios",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/CIVILLAX",
+      "source": "https://github.com/MichaelWave369/CIVILLAX",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiVital369",
+      "name": "PhiVital369",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 08 System and Security",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiVital369",
+      "source": "https://github.com/MichaelWave369/PhiVital369",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiGuardian",
+      "name": "PhiGuardian",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 08 System and Security",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiGuardian",
+      "source": "https://github.com/MichaelWave369/PhiGuardian",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiID",
+      "name": "PhiID",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 08 System and Security",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiID",
+      "source": "https://github.com/MichaelWave369/PhiID",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiDote",
+      "name": "PhiDote",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 08 System and Security",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiDote",
+      "source": "https://github.com/MichaelWave369/PhiDote",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiKeyshield369",
+      "name": "PhiKeyshield369",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 08 System and Security",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiKeyshield369",
+      "source": "https://github.com/MichaelWave369/PhiKeyshield369",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiMemory9",
+      "name": "PhiMemory9",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 08 System and Security",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiMemory9",
+      "source": "https://github.com/MichaelWave369/PhiMemory9",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiMail",
+      "name": "PhiMail",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 09 Everyday Computing",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiMail",
+      "source": "https://github.com/MichaelWave369/PhiMail",
+      "archived": false
+    },
+    {
+      "id": "phi:PhiVoice",
+      "name": "PhiVoice",
+      "description": "Convergence selection; public source only. Package, dependencies and runtime acceptance require review.",
+      "category": "Φ Convergence · 09 Everyday Computing",
+      "kind": "phi_repo",
+      "status": "review_required",
+      "platforms": [
+        "phios"
+      ],
+      "repo": "MichaelWave369/PhiVoice",
+      "source": "https://github.com/MichaelWave369/PhiVoice",
+      "archived": false
     }
-  ]
+  ],
+  "convergence_profile": {
+    "schema_version": "trellis.phios-convergence.v0.1",
+    "selection_date": "2026-12-05",
+    "scope": "Public repository selections only; local/private intake is separate. Classification does not grant install or execution authority.",
+    "groups": {
+      "01 Foundation": [
+        "PhiOS",
+        "Trellis"
+      ],
+      "02 Intelligence": [
+        "PhiMadaPrime",
+        "think-tank",
+        "phibot",
+        "Agentora",
+        "PhiServe",
+        "BrainC",
+        "SuperPhiVessel",
+        "PocketBrain",
+        "PhiGenesis",
+        "PhiPsyche"
+      ],
+      "03 Developer": [
+        "GitPorch",
+        "Vibe",
+        "PhiCompile",
+        "PhiTyper",
+        "PhiSkrit",
+        "Phithon",
+        "CodeBound",
+        "GMED",
+        "PhiRepoNerve",
+        "PhiProof"
+      ],
+      "04 Creative Studios": [
+        "FramefieldStudio",
+        "parallax-pixelforge",
+        "paracut",
+        "PHIVid",
+        "WaveForgeStudio",
+        "PhiBox",
+        "PHIAudio",
+        "PhiGrooveDrive",
+        "MoreBounceLabs",
+        "PhianoSheets",
+        "BounceDeck"
+      ],
+      "05 Network Operations": [
+        "parallax-watchtower",
+        "PhiPull",
+        "PhiMapper369",
+        "FieldAtlas",
+        "PhiCircuitLab",
+        "FieldShield",
+        "PhiShieldNetwork"
+      ],
+      "06 Research Laboratories": [
+        "PhiMatrix",
+        "XiPhiOmega",
+        "PhiSpacetime",
+        "PhiDiscovery",
+        "PhiSemantics",
+        "Altermath",
+        "NestedBubbleGear",
+        "PhiAtomic",
+        "PhiCortex",
+        "PhiHuman369"
+      ],
+      "07 Game Studios": [
+        "Blackout",
+        "RacetoOblivion",
+        "PhiQuest",
+        "PhiCade",
+        "PhiBall369",
+        "CIVILLAX",
+        "ElsewhereEngine",
+        "RetroVerse",
+        "WastelandWorkshopStudio"
+      ],
+      "08 System and Security": [
+        "PhiVital369",
+        "PhiGuardian",
+        "PhiID",
+        "PhiSafe",
+        "PhiDote",
+        "PhiKeyhole369",
+        "PhiKeyshield369",
+        "PhiMemory9",
+        "Memoria"
+      ],
+      "09 Everyday Computing": [
+        "Browsallax",
+        "phioffice369",
+        "PhiMail",
+        "PhiVoice",
+        "PhiScribe",
+        "Domistika",
+        "PhiPress",
+        "PhiLearn",
+        "ParaCalc369"
+      ]
+    },
+    "supplemented_entries": 30
+  }
 }
