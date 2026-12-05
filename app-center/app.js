@@ -55,8 +55,9 @@
     const last = ui.category.value;
     const categories = [...new Set(apps.map(a => a.category))].sort();
     ui.category.replaceChildren(new Option("All categories", "all"));
+    if (apps.some(isConvergenceApp)) ui.category.add(new Option("All Φ Convergence selections", "convergence"));
     for (const category of categories) ui.category.add(new Option(category, category));
-    ui.category.value = categories.includes(last) ? last : "all";
+    ui.category.value = categories.includes(last) || (last === "convergence" && apps.some(isConvergenceApp)) ? last : "all";
   }
 
   function filtersMatch(app) {
@@ -64,7 +65,9 @@
     if (query && ![app.name, app.description, app.repo, app.package_id].filter(Boolean)
         .some(value => value.toLowerCase().includes(query))) return false;
     if (ui.kind.value !== "all" && ui.kind.value !== app.kind) return false;
-    if (ui.category.value !== "all" && ui.category.value !== app.category) return false;
+    if (ui.category.value === "convergence") {
+      if (!isConvergenceApp(app)) return false;
+    } else if (ui.category.value !== "all" && ui.category.value !== app.category) return false;
     if (ui.platform.value !== "all" && !(app.platforms || []).includes(ui.platform.value)) return false;
     return true;
   }
@@ -248,7 +251,23 @@
     renderPlan();
   }
 
+  function convergenceCategory(name) {
+    const profile = metadata.convergence_profile;
+    if (!profile || profile.schema_version !== "trellis.phios-convergence.v0.1") return null;
+    for (const [group, names] of Object.entries(profile.groups || {})) {
+      if (Array.isArray(names) && names.includes(name)) return "Φ Convergence · " + group;
+    }
+    return null;
+  }
+
+  function isConvergenceApp(app) {
+    return app.kind === "phi_repo" && app.repo === "MichaelWave369/" + app.name &&
+      convergenceCategory(app.name) !== null;
+  }
+
   function guessedCategory(name) {
+    const selectedGroup = convergenceCategory(name);
+    if (selectedGroup) return selectedGroup;
     if (/phi(os|stream|serve|pie|kernel|madaprime|vine|portal|bridge|operator|reponerve|safe)|agentora|trellis|fieldshield|phircq/i.test(name)) return "Φ Infrastructure";
     if (/btm|elsewhere|retro|blackout|shed|spark|xr|vr|genewrist|bounce|reel|cine|waveforge|pixelforge|memeforge|infinite-commons|paperghost|framefield|phicade|phimath|focusbridge/i.test(name)) return "Φ Creative & XR";
     return "Φ Repositories";
@@ -647,7 +666,9 @@
       }
       apps = [...unique.values()];
       ui.snapshot.textContent = "Bundled public-repo snapshot: " + data.public_snapshot_at +
-        ". It may be stale; Refresh requests only public GitHub metadata.";
+        ". Includes reviewed Convergence selections added on " +
+        (data.convergence_profile?.selection_date || "an unspecified date") +
+        "; not a fresh full account snapshot. Refresh requests only public GitHub metadata.";
       refreshUI();
       setStatus("Catalog loaded. Selection and planning are local to this page.");
     } catch (error) {
